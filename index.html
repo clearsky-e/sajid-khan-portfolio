@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sajid Khan — Video Editor & Visual Storyteller</title>
+    <meta
+      name="description"
+      content="Portfolio of Sajid Khan — Video Editor specializing in News, Documentaries, YouTube, Shorts, Reels, and Post-Production."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Ambient Background Glows -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <a href="#home" class="brand">
+          <span class="rec-dot"></span>
+          <span>SAJID KHAN</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#skills" class="nav-link">Skills & Tools</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#contact" class="nav-btn">Get in Touch</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <div class="badge">
+              <span class="pulse"></span>
+              Available for editorial & freelance work
+            </div>
+            <h1 class="hero-title">
+              Stories that
+              <span class="gradient-text">stay with you.</span>
+            </h1>
+            <p class="hero-subtitle">
+              I’m <strong>Sajid Khan</strong>, a Delhi-based
+              <strong>video editor</strong> shaping news, documentaries and
+              social videos into clear, engaging stories.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#experience" class="btn btn-primary">
+                <span>See my experience</span>
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+
+            <div class="hero-meta">
+              <div class="meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Govind Puri, South East Delhi</span>
+              </div>
+              <div class="meta-divider"></div>
+              <div class="meta-item">
+                <span class="meta-label">Primary Suite</span>
+                <span class="meta-value">Premiere Pro & After Effects</span>
+              </div>
+              <div class="meta-divider"></div>
+              <div class="meta-item">
+                <span class="meta-label">Languages</span>
+                <span class="meta-value">Hindi & English</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial Timeline Mockup Card -->
+          <div class="hero-visual reveal delay-1">
+            <div class="editor-card">
+              <div class="editor-header">
+                <div class="window-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="sequence-name"
+                  >SEQUENCE_01_FINAL_MASTER.PRPROJ</span
+                >
+                <span class="timecode" id="timecode">00:01:24:18</span>
+              </div>
+
+              <div class="preview-screen">
+                <div class="safe-margins">
+                  <div class="rec-tag">● REC | 4K 25FPS</div>
+                  <div class="preview-center">
+                    <span class="role-pill">VIDEO EDITOR</span>
+                    <h2>SAJID KHAN</h2>
+                    <p>News • Documentary • YouTube • Reels</p>
+                  </div>
+                  <div class="audio-bars">
+                    <span></span><span></span><span></span><span></span
+                    ><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="timeline-tracks">
+                <div class="playhead"></div>
+                <div class="track">
+                  <span class="track-label">V2</span>
+                  <div
+                    class="clip clip-fx"
+                    style="width: 35%; margin-left: 15%"
+                  >
+                    Motion Graphics
+                  </div>
+                  <div class="clip clip-fx" style="width: 28%; margin-left: 8%">
+                    Lower Thirds
+                  </div>
+                </div>
+                <div class="track">
+                  <span class="track-label">V1</span>
+                  <div class="clip clip-video" style="width: 48%">
+                    A-Roll Story Cut
+                  </div>
+                  <div
+                    class="clip clip-video"
+                    style="width: 46%; margin-left: 4%"
+                  >
+                    B-Roll & Color Grade
+                  </div>
+                </div>
+                <div class="track">
+                  <span class="track-label">A1</span>
+                  <div class="clip clip-audio" style="width: 96%">
+                    Dialogue + SFX + Ambience Mix
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">01 / PROFILE</span>
+            <h2 class="section-title">Thoughtful edits. Clear storytelling.</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-card main-profile reveal">
+              <p class="lead-text">
+                Creative and detail-oriented Video Editor with strong skills in
+                <strong>storytelling, pacing, and visual flow</strong>.
+                Experienced in editing news videos, YouTube content, shorts,
+                reels, and documentary-style videos.
+              </p>
+              <p class="body-text">
+                Comfortable working with tight deadlines and realistic
+                visuals—whether cutting breaking news packages for broadcast and
+                digital newsrooms or crafting engaging social media edits
+                enhanced with color grading, seamless transitions, and motion
+                graphics.
+              </p>
+            </div>
+
+            <div class="about-highlights reveal delay-1">
+              <div class="stat-box">
+                <span class="stat-number">3+</span>
+                <span class="stat-desc">Media & Production Organizations</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number">BJMC</span>
+                <span class="stat-desc"
+                  >Journalism & Mass Communication Graduate</span
+                >
+              </div>
+              <div class="stat-box">
+                <span class="stat-number">24/7</span>
+                <span class="stat-desc"
+                  >Fast-Turnaround Newsroom Readiness</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">02 / CAREER TIMELINE</span>
+            <h2 class="section-title">Work Experience</h2>
+          </div>
+
+          <div class="timeline">
+            <!-- Role 1 -->
+            <article class="timeline-item reveal">
+              <div class="timeline-marker active"></div>
+              <div class="timeline-card">
+                <div class="timeline-top">
+                  <div>
+                    <span class="date-badge current">02/2025 – Present</span>
+                    <h3 class="role-title">Video Editor</h3>
+                    <h4 class="company-name">
+                      FELA News - Write For Right
+                      <span class="loc">• New Delhi, India</span>
+                    </h4>
+                  </div>
+                </div>
+                <p class="company-desc">
+                  India's leading digital news platform, delivering real-time
+                  updates across politics, entertainment, business, sports, and
+                  more with in-depth reporting across national and global news
+                  categories.
+                </p>
+                <ul class="role-list">
+                  <li>
+                    Edit real-time news stories and in-depth digital reports
+                    across politics, business, entertainment, and sports.
+                  </li>
+                  <li>
+                    Deliver factual, news-style visual edits built for clarity,
+                    credibility, and tight digital publishing schedules.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Role 2 -->
+            <article class="timeline-item reveal">
+              <div class="timeline-marker"></div>
+              <div class="timeline-card">
+                <div class="timeline-top">
+                  <div>
+                    <span class="date-badge">07/2024 – 02/2025</span>
+                    <h3 class="role-title">Video Editor</h3>
+                    <h4 class="company-name">
+                      Trihika Solutions <span class="loc">• Delhi, India</span>
+                    </h4>
+                  </div>
+                </div>
+                <p class="company-desc">
+                  A creative production company providing video editing services
+                  to diverse corporate and digital clients.
+                </p>
+                <ul class="role-list">
+                  <li>
+                    Edited promotional, corporate, and social media videos
+                    tailored to diverse client objectives.
+                  </li>
+                  <li>
+                    Collaborated directly with clients to refine video cuts and
+                    achieve desired narrative and brand outcomes.
+                  </li>
+                  <li>
+                    Enhanced raw footage with advanced post-production
+                    techniques including color grading, transitions, and motion
+                    graphics.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Role 3 -->
+            <article class="timeline-item reveal">
+              <div class="timeline-marker"></div>
+              <div class="timeline-card">
+                <div class="timeline-top">
+                  <div>
+                    <span class="date-badge">04/2024 – 06/2024</span>
+                    <h3 class="role-title">Video Editing Intern</h3>
+                    <h4 class="company-name">
+                      India News <span class="loc">• Delhi, India</span>
+                    </h4>
+                  </div>
+                </div>
+                <p class="company-desc">
+                  A national broadcast news organization providing multi-sector
+                  coverage.
+                </p>
+                <ul class="role-list">
+                  <li>
+                    Assisted in editing news segments and feature stories for
+                    broadcast television.
+                  </li>
+                  <li>
+                    Supported senior editors in ensuring timely delivery of
+                    daily broadcast content.
+                  </li>
+                  <li>
+                    Gained hands-on experience handling breaking news workflows
+                    and quick-turnaround projects.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills & Software Section -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">03 / CAPABILITIES</span>
+            <h2 class="section-title">Skills, Software & Languages</h2>
+          </div>
+
+          <div class="skills-layout">
+            <!-- Core Competencies -->
+            <div class="skill-panel reveal">
+              <h3 class="panel-title">Core Editing Expertise</h3>
+              <div class="skill-tags">
+                <div class="skill-chip">Video Editing & Storytelling</div>
+                <div class="skill-chip">News & Documentary Editing</div>
+                <div class="skill-chip">YouTube Videos, Shorts & Reels</div>
+                <div class="skill-chip">News-Style Factual Editing</div>
+                <div class="skill-chip">Thumbnail & Basic Visual Design</div>
+                <div class="skill-chip">Color Grading & Transitions</div>
+                <div class="skill-chip">Pacing & Visual Flow</div>
+              </div>
+            </div>
+
+            <!-- Software Proficiency -->
+            <div class="skill-panel reveal delay-1">
+              <h3 class="panel-title">Software Stack</h3>
+
+              <div class="software-item">
+                <div class="sw-header">
+                  <div class="sw-badge pr">Pr</div>
+                  <div>
+                    <h4>Adobe Premiere Pro</h4>
+                    <span
+                      >Primary Non-Linear Editing, Multi-Cam, Audio Sync &
+                      Color</span
+                    >
+                  </div>
+                  <span class="sw-level">Advanced</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" data-width="95%"></div>
+                </div>
+              </div>
+
+              <div class="software-item">
+                <div class="sw-header">
+                  <div class="sw-badge ae">Ae</div>
+                  <div>
+                    <h4>Adobe After Effects</h4>
+                    <span
+                      >Motion Graphics, Lower Thirds, Kinetic Titles & Visual
+                      Polish</span
+                    >
+                  </div>
+                  <span class="sw-level">Basic – Intermediate</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" data-width="72%"></div>
+                </div>
+              </div>
+
+              <div class="lang-box">
+                <span class="lang-label">Working Languages:</span>
+                <span class="lang-pill">Hindi (Fluent)</span>
+                <span class="lang-pill">English (Fluent)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">04 / ACADEMIC BACKGROUND</span>
+            <h2 class="section-title">Education</h2>
+          </div>
+
+          <div class="edu-card reveal">
+            <div class="edu-icon">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <div class="edu-details">
+              <span class="edu-year">2021 – 2024</span>
+              <h3>Bachelor of Journalism and Mass Communication (BJMC)</h3>
+              <p>Shri Ram Group of Colleges, Muzaffarnagar, Uttar Pradesh</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="contact-wrapper reveal">
+            <div class="contact-info">
+              <span class="section-tag">05 / LET'S COLLABORATE</span>
+              <h2 class="section-title">Ready to Cut Your Next Story?</h2>
+              <p class="contact-sub">
+                Reach out directly for newsroom roles, documentary editing,
+                YouTube channels, commercial edits, or freelance collaborations.
+              </p>
+
+              <div class="contact-cards">
+                <a href="tel:+918901340789" class="c-card">
+                  <span class="c-label">Phone / WhatsApp</span>
+                  <span class="c-value">+91 8901340789</span>
+                </a>
+
+                <div
+                  class="c-card copy-email"
+                  id="copyEmailCard"
+                  title="Click to copy email"
+                >
+                  <div>
+                    <span class="c-label">Email Address</span>
+                    <span class="c-value">ksajid7954@gmail.com</span>
+                  </div>
+                  <span class="copy-tag" id="copyStatus">Copy</span>
+                </div>
+
+                <div class="c-card">
+                  <span class="c-label">Location</span>
+                  <span class="c-value">Govind Puri, South East Delhi</span>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+              <h3>Send a Quick Brief</h3>
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="projectType">Project Type</label>
+                <select id="projectType">
+                  <option value="News / Documentary Edit">
+                    News / Documentary Edit
+                  </option>
+                  <option value="YouTube Long-Form Video">
+                    YouTube Long-Form Video
+                  </option>
+                  <option value="Shorts / Reels Package">
+                    Shorts / Reels Package
+                  </option>
+                  <option value="Corporate / Promotional Video">
+                    Corporate / Promotional Video
+                  </option>
+                  <option value="Full-Time / Freelance Role">
+                    Full-Time / Freelance Role
+                  </option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Project Details</label>
+                <textarea
+                  id="message"
+                  rows="4"
+                  placeholder="Share timeline, footage style, or requirements..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary full-width">
+                <span>Send a message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>
+          © <span id="year"></span> Sajid Khan. Video Editor & Visual
+          Storyteller.
+        </p>
+        <p class="footer-loc">South East Delhi, India</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
