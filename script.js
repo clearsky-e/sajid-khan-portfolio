@@ -97,25 +97,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   sections.forEach((sec) => sectionObserver.observe(sec));
 
-  // 6. Live Running Timecode in Hero NLE Preview Card (25 FPS)
-  const timecodeEl = document.getElementById("timecode");
-  if (timecodeEl) {
-    let totalFrames = 2118; // 00:01:24:18 at 25fps
-    setInterval(() => {
-      totalFrames++;
-      const fps = 25;
-      const frames = totalFrames % fps;
-      const totalSeconds = Math.floor(totalFrames / fps);
-      const seconds = totalSeconds % 60;
-      const minutes = Math.floor(totalSeconds / 60) % 60;
-      const hours = Math.floor(totalSeconds / 3600);
-
-      const pad = (n) => String(n).padStart(2, "0");
-      timecodeEl.textContent = `${pad(hours)}:${pad(minutes)}:${pad(seconds)}:${pad(frames)}`;
-    }, 40);
-  }
-
-  // 7. One-Click Copy Email Address
+  // 6. One-Click Copy Email Address
   const copyEmailCard = document.getElementById("copyEmailCard");
   const copyStatus = document.getElementById("copyStatus");
 
@@ -134,24 +116,26 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 8. Contact Form -> Pre-filled Mailto Launcher
-  const contactForm = document.getElementById("contactForm");
-  if (contactForm) {
-    contactForm.addEventListener("submit", (e) => {
+  // 7. WhatsApp Message Launcher
+  const whatsappForm = document.getElementById("whatsappForm");
+  const whatsappMessage = document.getElementById("whatsappMessage");
+
+  if (whatsappForm && whatsappMessage) {
+    whatsappMessage.addEventListener("input", () => {
+      whatsappMessage.setCustomValidity("");
+    });
+
+    whatsappForm.addEventListener("submit", (e) => {
       e.preventDefault();
-      const name = document.getElementById("name").value.trim();
-      const email = document.getElementById("email").value.trim();
-      const projectType = document.getElementById("projectType").value;
-      const message = document.getElementById("message").value.trim();
+      const message = whatsappMessage.value.trim();
 
-      const subject = encodeURIComponent(
-        `[Portfolio Inquiry] ${projectType} — ${name}`,
-      );
-      const body = encodeURIComponent(
-        `Hi Sajid,\n\nName: ${name}\nEmail: ${email}\nProject Type: ${projectType}\n\nDetails:\n${message}\n`,
-      );
+      if (!message) {
+        whatsappMessage.setCustomValidity("Please enter a message before continuing.");
+        whatsappMessage.reportValidity();
+        return;
+      }
 
-      window.location.href = `mailto:ksajid7954@gmail.com?subject=${subject}&body=${body}`;
+      window.location.href = `https://wa.me/918901340789?text=${encodeURIComponent(message)}`;
     });
   }
 });
